@@ -22,7 +22,7 @@
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,git,github,vscode,docker&perline=5" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,git,github,vscode,docker,visualstudio,csharp,flowbite,tailwind,bootstrap,sqlserver&perline=5" />
 
 </div>
 
